@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашнее задание</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!--Форма Создать новый аккаунт-->
+    <div id="registrationContainer" class="container">
+        <div class="image-container">
+            <img src="images/Girl.png" alt="Изображение" class="side-image">
+    </div>
+    <div class="form-container">
+    <h1 class="form-title">Создать Новый Аккаунт</h1>
+    <form id="accountForm">
+        <div class="name-row">
+            <div class="form-group">
+                <label for="firstName">Имя</label>
+                <input type="text" id="firstName" name="firstName">
+            </div>
+            <div class="form-group">
+                <label for="lastName">Фамилия</label>
+                <input type="text" id="lastName" name="lastName">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <div class="error-message" id="emailError">please enter a valid email address</div>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" maxlength="11" required>
+            <div class="error-message" id="phoneError">please enter a valid mobile number</div>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password" maxlength="10" required>
+        </div>
+
+        <button type="submit" class="submit-btn">Отправить</button>
+    </form>
+</div>
+<!-- Вторая форма "Войти" -->
+<div id="loginFormContainer" class="container">
+    <div class="image-container">
+        <img src="images/Girl.png" alt="Изображение" class="side-image">
+    </div>
+
+    <div class="form-container">
+        <h1 class="form-title">Войти</h1>
+        
+        <div id="loginError" class="error-message-box" style="display: none;">
+            Введенный логин или пароль не подходит
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" name="loginEmail" required>
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Пароль</label>
+                <input type="password" id="loginPassword" name="loginPassword" required>
+            </div>
+
+            <button type="submit" class="submit-btn">Войти</button>
+            <button type="button" class="back-btn" onclick="showRegistrationForm()">Назад к регистрации</button>
+        </form>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
